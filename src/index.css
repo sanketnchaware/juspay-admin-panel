@@ -1,0 +1,24 @@
+@import "tailwindcss";
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap");
+
+@theme {
+  --font-inter: "Inter", sans-serif;
+
+  --color-accent: rgba(28, 28, 28, 0.1);
+  --color-menuitem: rgba(28, 28, 28, 0.05);
+  --color-primaryBlue: rgba(227, 245, 255, 1);
+  --color-primaryLight: rgba(247, 249, 251, 1);
+  --color-primaryPurple: rgba(229, 236, 246, 1);
+  --color-lightBlack: rgba(28, 28, 28, 0.2);
+  --color-primaryBrand:rgba(28, 28, 28, 1);
+  --color-secondaryCyan:rgba(168, 197, 218, 1);
+  --color-blackVariant2:rgba(28, 28, 28, 0.4);
+}
+
+body {
+  @apply text-black font-inter;
+}
+
+.debug {
+  @apply border border-red-700;
+}
